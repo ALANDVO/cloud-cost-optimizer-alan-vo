@@ -83,7 +83,7 @@
     {
       "id": "auth-sso",
       "title": "OIDC/Keycloak Authentication with SAML Brokering",
-      "status": "in_progress",
+      "status": "done",
       "acceptance": [
         "Keycloak realm import configuration",
         "Backend session management with HttpOnly cookies",
