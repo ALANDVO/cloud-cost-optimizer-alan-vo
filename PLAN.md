@@ -39,7 +39,7 @@ Tests: `frontend/src/pages/__tests__/Dashboard.test.tsx`, `frontend/src/pages/__
 
 ### auth-sso — OIDC/Keycloak Authentication with SAML Brokering
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Keycloak realm import configuration
