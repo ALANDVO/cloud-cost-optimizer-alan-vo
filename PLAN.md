@@ -53,12 +53,16 @@ Tests: `backend/tests/test_auth.py:test_realm_config`
 
 ### docker-ci — Dockerfiles, Compose, and CI Pipeline
 
-Status: planned
+Status: in_progress
 
 Acceptance:
 - Backend and frontend Dockerfiles with non-root users
 - compose.yaml with Keycloak and persistent volumes
 - GitHub Actions CI running backend/frontend tests and Docker builds
+
+Implementation: `scripts/validate-docker-ci.py: docker-ci validation test script`, `backend/Dockerfile: non-root user appuser`, `frontend/Dockerfile: non-root user appuser`, `compose.yaml: Keycloak service with persistent volumes`, `.github/workflows/ci.yml: CI pipeline with test and Docker build jobs`
+
+Tests: `scripts/validate-docker-ci.py: docker-ci validation test`
 
 ### docs-packaging — Documentation, Packaging, and Portfolio Metadata
 

@@ -100,14 +100,22 @@
     {
       "id": "docker-ci",
       "title": "Dockerfiles, Compose, and CI Pipeline",
-      "status": "planned",
+      "status": "in_progress",
       "acceptance": [
         "Backend and frontend Dockerfiles with non-root users",
         "compose.yaml with Keycloak and persistent volumes",
         "GitHub Actions CI running backend/frontend tests and Docker builds"
       ],
-      "implementation": [],
-      "tests": []
+      "implementation": [
+        "scripts/validate-docker-ci.py: docker-ci validation test script",
+        "backend/Dockerfile: non-root user appuser",
+        "frontend/Dockerfile: non-root user appuser",
+        "compose.yaml: Keycloak service with persistent volumes",
+        ".github/workflows/ci.yml: CI pipeline with test and Docker build jobs"
+      ],
+      "tests": [
+        "scripts/validate-docker-ci.py: docker-ci validation test"
+      ]
     },
     {
       "id": "docs-packaging",
