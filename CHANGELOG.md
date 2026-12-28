@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.11.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
+## 1.10.1 — work-in-progress checkpoint
+
+### Improved
+- Backend Dockerfile: removed unnecessary system packages (gcc, libpq-dev) to reduce image size and improve security while maintaining non-root user setup
+
 ## 1.10.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
